@@ -1,0 +1,66 @@
+{
+  "company": {
+    "name": "شرکت بیمه دماوند",
+    "nameEn": "Damavand Insurance",
+    "tagline": "حفاظت مطمئن برای آینده شما",
+    "taglineEn": "Secure Protection for Your Future",
+    "description": "شرکت بیمه دماوند با بیش از دو دهه تجربه در صنعت بیمه، راه‌حل‌های بیمه‌ای منحصر به فردی ارائه می‌دهد.",
+    "established": "1999",
+    "locations": "تمام استان‌های کشور"
+  },
+  "stats": {
+    "customers": 500000,
+    "years": 25,
+    "satisfaction": 98,
+    "support": "24/7"
+  },
+  "services": [
+    {
+      "id": "auto",
+      "title": "بیمه خودرو",
+      "titleEn": "Auto Insurance",
+      "description": "پوشش کامل و جامع برای خودروی شما با بهترین قیمت",
+      "icon": "🚗"
+    },
+    {
+      "id": "life",
+      "title": "بیمه عمر",
+      "titleEn": "Life Insurance",
+      "description": "آینده‌ای امن برای شما و عزیزانتان",
+      "icon": "👨‍👩‍👧‍👦"
+    },
+    {
+      "id": "liability",
+      "title": "بیمه مسئولیت",
+      "titleEn": "Liability Insurance",
+      "description": "محافظت در برابر خطرات و مسئولیت‌های احتمالی",
+      "icon": "🛡️"
+    },
+    {
+      "id": "fire",
+      "title": "بیمه آتش‌سوزی",
+      "titleEn": "Fire Insurance",
+      "description": "حفاظت از دارایی‌های شما در برابر آتش",
+      "icon": "🔥"
+    }
+  ],
+  "values": [
+    {
+      "title": "اعتماد",
+      "description": "اعتماد مشتریان ارزشمندترین دارایی ماست"
+    },
+    {
+      "title": "شفافیت",
+      "description": "شفافیت کامل در تمام فرآیندها و خدمات"
+    },
+    {
+      "title": "تعهد",
+      "description": "تعهد به ارائه بهترین خدمات ممکن"
+    },
+    {
+      "title": "نوآوری",
+      "description": "به‌کارگیری تکنولوژی‌های روز برای بهبود خدمات"
+    }
+  ]
+}
+
